@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: AuctionPrice
+## Notes: Lightweight standalone addon that shows the lowest Auction House price in item tooltips (stack-aware).
+## Author: Xirex
+## Version: 1.0.0
+## IconTexture: Interface\Icons\INV_Misc_Coin_01
+## SavedVariables: AuctionPriceDB
+
+Core.lua
+Scanner.lua
+Tooltip.lua
